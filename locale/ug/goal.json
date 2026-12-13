@@ -1,0 +1,14 @@
+{
+  "phase.active": "داۋاملىشىۋاتقان نىشان",
+  "phase.active.disarmed": "ئاكتىپ ئەمەس نىشان",
+  "phase.paused": "ۋاقىتلىق توختىتىلغان نىشان",
+  "phase.blocked": "توسۇلغان نىشان",
+  "objective.aria": "نىشان مەقسىتى",
+  "commandInput.aria": "بۇيرۇق كىرگۈزۈش",
+  "action.save": "نىشاننى ساقلاش",
+  "action.cancel": "تەھرىرلەشنى بىكار قىلىش",
+  "action.pause": "نىشاننى ۋاقىتلىق توختىتىش",
+  "action.resume": "نىشاننى داۋاملاشتۇرۇش",
+  "action.edit": "نىشاننى تەھرىرلەش",
+  "action.clear": "نىشاننى تازىلاش"
+}

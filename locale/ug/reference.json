@@ -1,0 +1,19 @@
+{
+  "menu.addToChat": "پاراڭغا قوشۇش",
+  "menu.addToChatFailed": "ھۆججەت قوشالمىدى. پاراڭغا قايتىپ قايتا سىناڭ.",
+  "section.files": "ھۆججەتلەر ۋە قىسقۇچلار",
+  "section.subagents": "تارماق ئاگېنتلار",
+  "section.sessions": "سېسىيەلەر",
+  "candidate.noCwd": "(cwd يوق)",
+  "crumb.root": "خىزمەت بوشلۇقى",
+  "fileOpen.title": "ھۆججەت ئېچىلالمىدى",
+  "fileOpen.failed": "“{path}” ئېچىلالمىدى. قايتا سىناڭ ياكى بۇ ئۇچۇرنى تاقاڭ.",
+  "fileOpen.close": "تاقاش",
+  "fileOpen.retry": "قايتا سىناش",
+  "time.now": "ھازىر",
+  "time.minutes": "{n}مىنۇت",
+  "time.hours": "{n}سائەت",
+  "time.days": "{n}كۈن",
+  "time.months": "{n}ئاي",
+  "time.years": "{n}يىل"
+}

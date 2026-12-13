@@ -1,0 +1,18 @@
+{
+  "chip.label": "پىلان",
+  "preview.title": "پىلان",
+  "preview.document": "پىلان · Markdown",
+  "preview.action": "ئېچىش",
+  "preview.open": "پىلاننى يان بالداقتا ئېچىش",
+  "preview.full": "پۈتۈن پىلاننى كۆرۈش",
+  "preview.openNamed": "پىلاننى ئېچىش: {title}",
+  "preview.loading": "پىلان يۈكلىنىۋاتىدۇ…",
+  "preview.failed": "پىلان يۈكلىنەلمىدى",
+  "preview.invalidAddress": "ئىناۋەتسىز پىلان ئادرېسى",
+  "preview.notFound": "بۇ پىلان تېپىلمىدى",
+  "preview.unavailable": "پىلان ئالدىن كۆرۈش ئىشلىتىلمەيدۇ",
+  "preview.expired": "بۇ ۋاقىتلىق پىلان ئالدىن كۆرۈشنىڭ ۋاقتى ئۆتتى. ساقلاۋاتقان تەكشۈرۈش كارتىسىدىن قايتا ئېچىڭ.",
+  "chip.on.aria": "پىلان ھالىتى ئېچىلدى، تاقاش ئۈچۈن بېسىڭ",
+  "chip.on.title": "پىلان ھالىتى ئېچىلدى — تاقاش ئۈچۈن چېكىڭ (/plan off)",
+  "chip.exitFailed": "پىلان ھالىتىدىن چىقىش مەغلۇپ بولدى"
+}

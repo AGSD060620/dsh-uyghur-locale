@@ -1,0 +1,7 @@
+# dsh-uyghur-locale bundle patch: inserts the Uyghur locale row into a
+# profile roster. Activate with either edition:
+#   dsh plugin --profile desktop add link:<folder>
+#   dsh plugin --profile web add link:<folder>
+- insert:
+    - id: uyghur-locale
+      name: 'dsh-uyghur-locale'

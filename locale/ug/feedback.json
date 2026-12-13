@@ -1,0 +1,22 @@
+{
+  "action.like": "ياخشى جاۋاب",
+  "action.likeActive": "باھانى چىقىرىۋېتىش",
+  "action.dislike": "ناچار جاۋاب",
+  "action.dislikeActive": "باھانى چىقىرىۋېتىش",
+  "dialog.title": "پىكىر يوللاش",
+  "dialog.categories": "پىكىر تۈرى",
+  "dialog.detail": "پىكىر تەپسىلاتى",
+  "dialog.hint": "ياخشىلىشىمىزغا ياردەم بېرىش ئۈچۈن تەپسىلات قوشۇڭ. يوللىغانلىرىڭىزغا نۆۋەتتىكى پاراڭ خاتىرىسى قوشۇلىدۇ.",
+  "category.task-result": "ۋەزىپە نەتىجىسى",
+  "category.instruction-following": "كۆرسەتمىنى چۈشىنىش ۋە ئەمەل قىلىش",
+  "category.product-interaction": "مەھسۇلات ئىقتىدارلىرى ۋە ئۆزئارا تەسىر",
+  "category.service-stability": "مۇقىملىق ۋە سۈرئەت",
+  "category.resource-cost": "بايلىق ئىشلىتىش ۋە تەننەرخ",
+  "category.security-privacy-permission": "بىخەتەرلىك، شەخسىي مەخپىيەتلىك ۋە ھوقۇقلار",
+  "category.other": "باشقا",
+  "toast.recorded": "پىكىرىڭىزگە رەھمەت",
+  "error.conflict": "بۇ پىكىر باشقا يەردە ئۆزگەردى؛ ئەڭ يېڭى ھالەت كۆرسىتىلىۋاتىدۇ",
+  "error.load": "پىكىر يۈكلىنەلمىدى",
+  "error.generic": "پىكىر ساقلىنالمىدى",
+  "error.noteTooLarge": "چۈشەندۈرۈش بەك ئۇزۇن؛ قىسقارتىپ قايتا يوللاڭ"
+}
